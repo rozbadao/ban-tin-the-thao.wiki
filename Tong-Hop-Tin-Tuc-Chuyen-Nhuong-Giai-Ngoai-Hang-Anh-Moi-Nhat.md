@@ -1,6 +1,6 @@
 # Tổng hợp tin tức chuyển nhượng giải ngoại hạng Anh mới nhất
 
-Hôm nay, Bantinthethao.tv sẽ tổng hợp tin chuyển nhượng bóng đá Ngoại hạng Anh. Chi tiết tin tức chuyển nhượng của các giải khác các bạn có thể xem thêm tại lịch thi đấu bóng đá Ngoại hạng Anh.
+Hôm nay, Bantinthethao.tv sẽ tổng hợp **[tin chuyển nhượng bóng đá Ngoại hạng Anh](https://github.com/rozbadao/ban-tin-the-thao/wiki/Tong-Hop-Tin-Tuc-Chuyen-Nhuong-Giai-Ngoai-Hang-Anh-Moi-Nhat)**. Chi tiết tin tức chuyển nhượng của các giải khác các bạn có thể xem thêm tại lịch thi đấu bóng đá Ngoại hạng Anh.
 
 **Coutinho rời khỏi câu lạc bộ Liverpool**
 
